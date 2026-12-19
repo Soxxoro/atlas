@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  --bg-primary: #F7F4EA;
+  --bg-secondary: #EAE4D6;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #FFFFFF;
+  --text-primary: #242C29;
+  --text-secondary: #4A5651;
+  --text-muted: #6E7A74;
+  --border-color: rgba(23, 63, 53, 0.12);
+  --accent-forest: #173F35;
+  --accent-evergreen: #245C4A;
+  --accent-coral: #D98268;
+  --accent-ochre: #D6AE65;
+  --shadow-soft: 0 12px 36px -10px rgba(23, 63, 53, 0.10), 0 4px 12px -4px rgba(23, 63, 53, 0.05);
+  --shadow-neu: 8px 8px 20px rgba(23, 63, 53, 0.06), -8px -8px 20px rgba(255, 255, 255, 0.85);
+}
+
+.dark {
+  --bg-primary: #101E19;
+  --bg-secondary: #172B24;
+  --bg-card: #1A3028;
+  --bg-elevated: #213B32;
+  --text-primary: #F7F4EA;
+  --text-secondary: #D4CFC2;
+  --text-muted: #9BA8A1;
+  --border-color: rgba(247, 244, 234, 0.12);
+  --accent-forest: #245C4A;
+  --accent-evergreen: #337A63;
+  --accent-coral: #E08F76;
+  --accent-ochre: #E0BA74;
+  --shadow-soft: 0 16px 40px -12px rgba(0, 0, 0, 0.45), 0 4px 12px -4px rgba(0, 0, 0, 0.3);
+  --shadow-neu: 8px 8px 20px rgba(0, 0, 0, 0.35), -6px -6px 18px rgba(36, 92, 74, 0.14);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+.font-editorial {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-sans-ui {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.font-metric {
+  font-family: 'Space Grotesk', monospace;
+}
+
+.surface-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-soft);
+}
+
+.surface-neu {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-neu);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent-evergreen);
+  border-radius: 9999px;
+}
